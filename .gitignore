@@ -1,0 +1,4 @@
+/.env
+/.sconsign.dblite
+/PractiseAddon.nvda-addon
+/SConstruct
